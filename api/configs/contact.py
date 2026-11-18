@@ -11,11 +11,6 @@ PHONE_REGEX = r'^\+?[1-9]\d{1,14}$'
 def _env(name: str) -> str:
     return (os.environ.get(name) or "").strip().strip('"').strip("'")
 
-resend.api_key = _env("RESEND_API_KEY")
-YOUR_EMAIL = _env("YOUR_EMAIL")
-SENDER_EMAIL = _env("RESEND_SENDER_EMAIL")
-
-
 @contact_bp.route('/contact', methods=['POST'])
 @limiter.limit("3 per minute; 10 per hour")
 def handle_contact_submission():
