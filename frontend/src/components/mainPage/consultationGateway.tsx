@@ -201,7 +201,7 @@ const ConsultationGateway = () => {
                                 <p className="plan-tagline">Comprehensive alignment toward optimized vitality.</p>
 
                                 <div className="plan-price">
-                                    <span className="amount">$1000 </span>
+                                    <span className="amount">$25</span>
                                     <span className="period">/ One-time setup fee</span>
                                 </div>
 
